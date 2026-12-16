@@ -5,13 +5,13 @@ class Solution(object):
         :rtype: List[int]
         """
         # result = [nums[0]]
-        x = len(nums)
+        # x = len(nums)
         # for num in range(1,x):
         #     result.append(nums[num]+result[num-1])
 
         # return result
 
-        for i in range(1,x):
+        for i in range(1,len(nums)):
             nums[i] += nums[i-1]
 
         return nums
