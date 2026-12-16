@@ -4,9 +4,14 @@ class Solution(object):
         :type nums: List[int]
         :rtype: List[int]
         """
-        result = [nums[0]]
+        # result = [nums[0]]
         x = len(nums)
-        for num in range(1,x):
-            result.append(nums[num]+result[num-1])
+        # for num in range(1,x):
+        #     result.append(nums[num]+result[num-1])
 
-        return result
+        # return result
+
+        for i in range(1,x):
+            nums[i] += nums[i-1]
+
+        return nums
