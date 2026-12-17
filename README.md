@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/kilobyte-developer/DSA2026/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/kilobyte-developer/DSA2026/tree/master/0015-3sum) |
+| [0053-maximum-subarray](https://github.com/kilobyte-developer/DSA2026/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/kilobyte-developer/DSA2026/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kilobyte-developer/DSA2026/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0162-find-peak-element](https://github.com/kilobyte-developer/DSA2026/tree/master/0162-find-peak-element) |
@@ -110,6 +111,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/kilobyte-developer/DSA2026/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kilobyte-developer/DSA2026/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/kilobyte-developer/DSA2026/tree/master/0509-fibonacci-number) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/kilobyte-developer/DSA2026/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -126,4 +128,8 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/kilobyte-developer/DSA2026/tree/master/0509-fibonacci-number) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/kilobyte-developer/DSA2026/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
