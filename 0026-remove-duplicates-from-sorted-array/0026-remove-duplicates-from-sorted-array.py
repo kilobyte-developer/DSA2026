@@ -6,7 +6,7 @@ class Solution(object):
         """
         
         l = 0
-        r = l+1
+        r = 1
         # n = len(nums)
         while r<len(nums) :
 
