@@ -5,7 +5,7 @@ class Solution(object):
         :rtype: List[int]
         """
         for i in range(len(nums)):
-            nums[i] = abs(nums[i]**2)
+            nums[i] = nums[i]**2
 
         nums.sort()
 
