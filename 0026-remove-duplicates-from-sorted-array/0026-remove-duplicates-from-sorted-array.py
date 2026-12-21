@@ -7,8 +7,8 @@ class Solution(object):
         
         l = 0
         r = l+1
-        n = len(nums)
-        while r<n :
+        # n = len(nums)
+        while r<len(nums) :
 
             if nums[r] == nums[l]:
                 r+=1
