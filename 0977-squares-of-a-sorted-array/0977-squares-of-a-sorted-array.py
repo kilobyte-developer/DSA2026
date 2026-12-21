@@ -4,9 +4,17 @@ class Solution(object):
         :type nums: List[int]
         :rtype: List[int]
         """
-        for i in range(len(nums)):
-            nums[i] = nums[i]**2
+        n = len(nums)
+        res = [0]*n
+        l,r = 0,n-1
 
-        nums.sort()
-
-        return nums
+        for i in range(n-1,-1,-1):
+            if abs(nums[l]) > abs(nums[r]):
+                res[i] = nums[l]*nums[l]
+                l+=1
+            else:
+                res[i] = nums[r]*nums[r]
+                r-=1
+        
+        return res
+        
