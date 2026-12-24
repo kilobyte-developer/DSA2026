@@ -91,6 +91,7 @@
 | [0509-fibonacci-number](https://github.com/kilobyte-developer/DSA2026/tree/master/0509-fibonacci-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/kilobyte-developer/DSA2026/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/kilobyte-developer/DSA2026/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2235-add-two-integers](https://github.com/kilobyte-developer/DSA2026/tree/master/2235-add-two-integers) |
 ## Simulation
 |  |
 | ------- |
