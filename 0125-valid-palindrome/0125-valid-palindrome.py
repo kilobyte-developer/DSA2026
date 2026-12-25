@@ -4,12 +4,10 @@ class Solution(object):
         :type s: str
         :rtype: bool
         """
-        isPalindrome = "".join(char for char in s if char.isalnum()).lower()
-
-        l=0
-        r = len(isPalindrome)-1
-        while l<r:
-            if isPalindrome[l]!= isPalindrome[r]:
+        result = "".join(char for char in s if char.isalnum()).lower()
+        l,r = 0,len(result)-1
+        while(l<r):
+            if result[l]!=result[r]:
                 return False
             l+=1
             r-=1
