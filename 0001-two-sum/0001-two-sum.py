@@ -5,13 +5,11 @@ class Solution(object):
         :type target: int
         :rtype: List[int]
         """
-        seen = {}
+        mp = {}
 
-        for i, num in enumerate(nums):
-            needed = target - num
-
-            if needed in seen:
-                return [seen[needed],i]
-            
-            seen[num] = i
-            
+        for i,num in enumerate(nums):
+            diff = target - num
+            if diff in mp:
+                return[mp[diff], i]
+            else:
+                mp[num] = i
