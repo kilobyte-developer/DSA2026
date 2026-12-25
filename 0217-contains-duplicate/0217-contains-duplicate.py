@@ -11,5 +11,4 @@ class Solution(object):
                 return True
             else:
                 mp[nums[i]] = i
-        
         return False
