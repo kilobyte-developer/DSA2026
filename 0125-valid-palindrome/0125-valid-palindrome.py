@@ -5,10 +5,15 @@ class Solution(object):
         :rtype: bool
         """
         
-        s = s.lower()
-        new = ""
+        l = 0
+        result = "".join(char for char in s if char.isalnum()).lower()
+        r = len(result) -1
 
-        for i in s:
-            if i.isalnum():
-                new+=i
-        return new==new[::-1]
+        while(l<r):
+            if result[l] == result[r]:
+                l+=1
+                r-=1
+            else:
+                return False
+        
+        return True
