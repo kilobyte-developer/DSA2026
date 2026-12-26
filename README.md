@@ -32,6 +32,7 @@
 | [0242-valid-anagram](https://github.com/kilobyte-developer/DSA2026/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/kilobyte-developer/DSA2026/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/kilobyte-developer/DSA2026/tree/master/0349-intersection-of-two-arrays) |
+| [0383-ransom-note](https://github.com/kilobyte-developer/DSA2026/tree/master/0383-ransom-note) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/kilobyte-developer/DSA2026/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Two Pointers
 |  |
@@ -72,6 +73,7 @@
 | [0125-valid-palindrome](https://github.com/kilobyte-developer/DSA2026/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/kilobyte-developer/DSA2026/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/kilobyte-developer/DSA2026/tree/master/0344-reverse-string) |
+| [0383-ransom-note](https://github.com/kilobyte-developer/DSA2026/tree/master/0383-ransom-note) |
 | [0412-fizz-buzz](https://github.com/kilobyte-developer/DSA2026/tree/master/0412-fizz-buzz) |
 ## Union-Find
 |  |
@@ -145,4 +147,8 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/kilobyte-developer/DSA2026/tree/master/0014-longest-common-prefix) |
+## Counting
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/kilobyte-developer/DSA2026/tree/master/0383-ransom-note) |
 <!---LeetCode Topics End-->
