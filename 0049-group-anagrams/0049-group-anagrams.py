@@ -1,11 +1,20 @@
-from collections import defaultdict
-
 class Solution(object):
     def groupAnagrams(self, strs):
-        mp = defaultdict(list)
+        """
+        :type strs: List[str]
+        :rtype: List[List[str]]
+        """
+        mp = {}
         
         for s in strs:
-            key = "".join(sorted(s))
+            count = [0] * 26
+            for ch in s:
+                count[ord(ch) - ord('a')] += 1
+            
+            key = tuple(count)
+            
+            if key not in mp:
+                mp[key] = []
             mp[key].append(s)
             
         return list(mp.values())
