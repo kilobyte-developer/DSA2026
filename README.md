@@ -8,6 +8,7 @@
 | [0014-longest-common-prefix](https://github.com/kilobyte-developer/DSA2026/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/kilobyte-developer/DSA2026/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kilobyte-developer/DSA2026/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0049-group-anagrams](https://github.com/kilobyte-developer/DSA2026/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/kilobyte-developer/DSA2026/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/kilobyte-developer/DSA2026/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kilobyte-developer/DSA2026/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -28,6 +29,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/kilobyte-developer/DSA2026/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/kilobyte-developer/DSA2026/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/kilobyte-developer/DSA2026/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/kilobyte-developer/DSA2026/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/kilobyte-developer/DSA2026/tree/master/0268-missing-number) |
@@ -58,6 +60,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/kilobyte-developer/DSA2026/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/kilobyte-developer/DSA2026/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/kilobyte-developer/DSA2026/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/kilobyte-developer/DSA2026/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/kilobyte-developer/DSA2026/tree/master/0242-valid-anagram) |
@@ -69,6 +72,7 @@
 | ------- |
 | [0006-zigzag-conversion](https://github.com/kilobyte-developer/DSA2026/tree/master/0006-zigzag-conversion) |
 | [0014-longest-common-prefix](https://github.com/kilobyte-developer/DSA2026/tree/master/0014-longest-common-prefix) |
+| [0049-group-anagrams](https://github.com/kilobyte-developer/DSA2026/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/kilobyte-developer/DSA2026/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/kilobyte-developer/DSA2026/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/kilobyte-developer/DSA2026/tree/master/0242-valid-anagram) |
