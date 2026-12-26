@@ -23,6 +23,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/kilobyte-developer/DSA2026/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/kilobyte-developer/DSA2026/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1672-richest-customer-wealth](https://github.com/kilobyte-developer/DSA2026/tree/master/1672-richest-customer-wealth) |
+| [1920-build-array-from-permutation](https://github.com/kilobyte-developer/DSA2026/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/kilobyte-developer/DSA2026/tree/master/1929-concatenation-of-array) |
 | [3364-minimum-positive-sum-subarray](https://github.com/kilobyte-developer/DSA2026/tree/master/3364-minimum-positive-sum-subarray) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/kilobyte-developer/DSA2026/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -120,6 +121,7 @@
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/kilobyte-developer/DSA2026/tree/master/0412-fizz-buzz) |
+| [1920-build-array-from-permutation](https://github.com/kilobyte-developer/DSA2026/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/kilobyte-developer/DSA2026/tree/master/1929-concatenation-of-array) |
 ## Prefix Sum
 |  |
