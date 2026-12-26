@@ -103,6 +103,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/kilobyte-developer/DSA2026/tree/master/0009-palindrome-number) |
 | [0268-missing-number](https://github.com/kilobyte-developer/DSA2026/tree/master/0268-missing-number) |
+| [0371-sum-of-two-integers](https://github.com/kilobyte-developer/DSA2026/tree/master/0371-sum-of-two-integers) |
 | [0412-fizz-buzz](https://github.com/kilobyte-developer/DSA2026/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/kilobyte-developer/DSA2026/tree/master/0509-fibonacci-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/kilobyte-developer/DSA2026/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -130,6 +131,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/kilobyte-developer/DSA2026/tree/master/0268-missing-number) |
+| [0371-sum-of-two-integers](https://github.com/kilobyte-developer/DSA2026/tree/master/0371-sum-of-two-integers) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/kilobyte-developer/DSA2026/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/kilobyte-developer/DSA2026/tree/master/1486-xor-operation-in-an-array) |
 ## Dynamic Programming
