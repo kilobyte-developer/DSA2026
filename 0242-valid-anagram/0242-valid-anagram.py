@@ -5,16 +5,16 @@ class Solution(object):
         :type t: str
         :rtype: bool
         """
-        mp1 = {}
-        mp2 = {}
-
-        if len(s)!=len(t):
+        mp = {}
+        if len(s)!= len(t):
             return False
 
-        for char1 in s:
-            mp1[char1] = mp1.get(char1,0)+1
+        for ch in s:
+            mp[ch] = mp.get(ch,0)+1
         
-        for char2 in t:
-            mp2[char2] = mp2.get(char2,0)+1
-
-        return mp1==mp2
+        for ch in t:
+            if ch not in mp or mp[ch] == 0:
+                return False
+            mp[ch] -= 1
+        
+        return True
