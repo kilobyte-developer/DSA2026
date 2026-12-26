@@ -7,6 +7,9 @@ class Solution(object):
         """
         mp = {}
 
+        if len(ransomNote) > len(magazine):
+            return False
+
         for ch in magazine:
             mp[ch] = mp.get(ch,0)+1
         
