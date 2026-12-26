@@ -108,6 +108,7 @@
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/kilobyte-developer/DSA2026/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/kilobyte-developer/DSA2026/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2235-add-two-integers](https://github.com/kilobyte-developer/DSA2026/tree/master/2235-add-two-integers) |
+| [2413-smallest-even-multiple](https://github.com/kilobyte-developer/DSA2026/tree/master/2413-smallest-even-multiple) |
 ## Simulation
 |  |
 | ------- |
@@ -164,4 +165,8 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/kilobyte-developer/DSA2026/tree/master/0387-first-unique-character-in-a-string) |
+## Number Theory
+|  |
+| ------- |
+| [2413-smallest-even-multiple](https://github.com/kilobyte-developer/DSA2026/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->
