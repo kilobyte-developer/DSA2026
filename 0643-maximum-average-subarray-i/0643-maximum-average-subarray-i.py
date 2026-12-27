@@ -1,23 +1,24 @@
+
 class Solution(object):
     def findMaxAverage(self, nums, k):
-        """
-        :type nums: List[int]
-        :type k: int
-        :rtype: float
-        """
-        p1 = 0
-        p2 = k
-        tempSum = sum(nums[0:k])
-        maxAvg = tempSum/float(k)
-        while p2<len(nums):
-            tempSum += nums[p2]
-            tempSum -= nums[p1]
-            tempAvg = tempSum/float(k)
+        
+        l = 0
+        r = k - 1
+        currSum = 0
 
-            if tempAvg>maxAvg:
-                maxAvg = tempAvg
+        for i in range(k):
+            currSum += nums[i]
+
+        maxSum = currSum
+
+        while r < len(nums) - 1:
             
-            p2+=1
-            p1+=1
+            currSum -= nums[l]
+            l += 1
 
-        return maxAvg
+            r += 1
+            currSum += nums[r]
+
+            maxSum = max(currSum, maxSum)
+
+        return maxSum / float(k)
