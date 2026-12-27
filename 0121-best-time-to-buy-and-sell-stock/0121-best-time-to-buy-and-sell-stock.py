@@ -4,7 +4,7 @@ class Solution(object):
         :type prices: List[int]
         :rtype: int
         """
-        minPrice = prices[0]
+        minPrice = float('inf')
         maxProfit = 0
 
         for price in prices:
