@@ -85,6 +85,7 @@
 | [0383-ransom-note](https://github.com/kilobyte-developer/DSA2026/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/kilobyte-developer/DSA2026/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/kilobyte-developer/DSA2026/tree/master/0412-fizz-buzz) |
+| [3894-traffic-signal-color](https://github.com/kilobyte-developer/DSA2026/tree/master/3894-traffic-signal-color) |
 ## Union-Find
 |  |
 | ------- |
@@ -117,12 +118,14 @@
 | [2652-sum-multiples](https://github.com/kilobyte-developer/DSA2026/tree/master/2652-sum-multiples) |
 | [2769-find-the-maximum-achievable-number](https://github.com/kilobyte-developer/DSA2026/tree/master/2769-find-the-maximum-achievable-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/kilobyte-developer/DSA2026/tree/master/2894-divisible-and-non-divisible-sums-difference) |
+| [3894-traffic-signal-color](https://github.com/kilobyte-developer/DSA2026/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/kilobyte-developer/DSA2026/tree/master/0412-fizz-buzz) |
 | [1920-build-array-from-permutation](https://github.com/kilobyte-developer/DSA2026/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/kilobyte-developer/DSA2026/tree/master/1929-concatenation-of-array) |
+| [3894-traffic-signal-color](https://github.com/kilobyte-developer/DSA2026/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
