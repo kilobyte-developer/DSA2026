@@ -8,6 +8,7 @@
 | [0014-longest-common-prefix](https://github.com/kilobyte-developer/DSA2026/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/kilobyte-developer/DSA2026/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kilobyte-developer/DSA2026/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0035-search-insert-position](https://github.com/kilobyte-developer/DSA2026/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/kilobyte-developer/DSA2026/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/kilobyte-developer/DSA2026/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/kilobyte-developer/DSA2026/tree/master/0088-merge-sorted-array) |
@@ -57,6 +58,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/kilobyte-developer/DSA2026/tree/master/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/kilobyte-developer/DSA2026/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kilobyte-developer/DSA2026/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/kilobyte-developer/DSA2026/tree/master/0268-missing-number) |
