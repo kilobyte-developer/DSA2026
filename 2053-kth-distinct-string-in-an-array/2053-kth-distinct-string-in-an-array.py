@@ -18,9 +18,6 @@ class Solution(object):
                 count += 1
                 if count == k:
                     kth = ch
-                    break
+                    return kth
         
-        if count == k:
-            return kth
-        else:
-            return ""
+        return ""
