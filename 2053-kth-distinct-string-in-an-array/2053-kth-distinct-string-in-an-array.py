@@ -17,7 +17,7 @@ class Solution(object):
             if mp[ch] == 1:
                 count += 1
                 if count == k:
-                    kth = "".join(ch)
+                    kth = ch
                     break
         
         if count == k:
