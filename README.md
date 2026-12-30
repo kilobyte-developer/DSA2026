@@ -28,6 +28,7 @@
 | [1672-richest-customer-wealth](https://github.com/kilobyte-developer/DSA2026/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/kilobyte-developer/DSA2026/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/kilobyte-developer/DSA2026/tree/master/1929-concatenation-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kilobyte-developer/DSA2026/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3364-minimum-positive-sum-subarray](https://github.com/kilobyte-developer/DSA2026/tree/master/3364-minimum-positive-sum-subarray) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/kilobyte-developer/DSA2026/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Hash Table
@@ -42,6 +43,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/kilobyte-developer/DSA2026/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/kilobyte-developer/DSA2026/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/kilobyte-developer/DSA2026/tree/master/0387-first-unique-character-in-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kilobyte-developer/DSA2026/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/kilobyte-developer/DSA2026/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Two Pointers
 |  |
@@ -91,6 +93,7 @@
 | [0383-ransom-note](https://github.com/kilobyte-developer/DSA2026/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/kilobyte-developer/DSA2026/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/kilobyte-developer/DSA2026/tree/master/0412-fizz-buzz) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kilobyte-developer/DSA2026/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/kilobyte-developer/DSA2026/tree/master/3894-traffic-signal-color) |
 ## Union-Find
 |  |
@@ -184,6 +187,7 @@
 | ------- |
 | [0383-ransom-note](https://github.com/kilobyte-developer/DSA2026/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/kilobyte-developer/DSA2026/tree/master/0387-first-unique-character-in-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kilobyte-developer/DSA2026/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Queue
 |  |
 | ------- |
