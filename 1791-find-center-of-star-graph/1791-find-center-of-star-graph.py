@@ -4,15 +4,7 @@ class Solution(object):
         :type edges: List[List[int]]
         :rtype: int
         """
-        mp = {}
-        k = len(edges)
-        for i in edges:
-            for j in i:
-                if j in mp:
-                    mp[j] += 1
-                else:
-                    mp[j] = 1
-
-                if mp[j] == k:
-                    return j
         
+        if edges[0][0] in edges[1]:
+            return edges[0][0]
+        return edges[0][1]
