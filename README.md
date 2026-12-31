@@ -40,6 +40,7 @@ Updated automatically when solutions are pushed to the repository.
 | [1480-running-sum-of-1d-array](https://github.com/kilobyte-developer/DSA2026/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/kilobyte-developer/DSA2026/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1672-richest-customer-wealth](https://github.com/kilobyte-developer/DSA2026/tree/master/1672-richest-customer-wealth) |
+| [1732-find-the-highest-altitude](https://github.com/kilobyte-developer/DSA2026/tree/master/1732-find-the-highest-altitude) |
 | [1748-sum-of-unique-elements](https://github.com/kilobyte-developer/DSA2026/tree/master/1748-sum-of-unique-elements) |
 | [1920-build-array-from-permutation](https://github.com/kilobyte-developer/DSA2026/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/kilobyte-developer/DSA2026/tree/master/1929-concatenation-of-array) |
@@ -165,6 +166,7 @@ Updated automatically when solutions are pushed to the repository.
 | [0724-find-pivot-index](https://github.com/kilobyte-developer/DSA2026/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/kilobyte-developer/DSA2026/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/kilobyte-developer/DSA2026/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1732-find-the-highest-altitude](https://github.com/kilobyte-developer/DSA2026/tree/master/1732-find-the-highest-altitude) |
 | [3364-minimum-positive-sum-subarray](https://github.com/kilobyte-developer/DSA2026/tree/master/3364-minimum-positive-sum-subarray) |
 ## Matrix
 |  |
