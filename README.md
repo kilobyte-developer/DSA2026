@@ -32,6 +32,7 @@ Updated automatically when solutions are pushed to the repository.
 | [0349-intersection-of-two-arrays](https://github.com/kilobyte-developer/DSA2026/tree/master/0349-intersection-of-two-arrays) |
 | [0643-maximum-average-subarray-i](https://github.com/kilobyte-developer/DSA2026/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/kilobyte-developer/DSA2026/tree/master/0704-binary-search) |
+| [0905-sort-array-by-parity](https://github.com/kilobyte-developer/DSA2026/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/kilobyte-developer/DSA2026/tree/master/0977-squares-of-a-sorted-array) |
 | [1207-unique-number-of-occurrences](https://github.com/kilobyte-developer/DSA2026/tree/master/1207-unique-number-of-occurrences) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/kilobyte-developer/DSA2026/tree/master/1394-find-lucky-integer-in-an-array) |
@@ -73,6 +74,7 @@ Updated automatically when solutions are pushed to the repository.
 | [0344-reverse-string](https://github.com/kilobyte-developer/DSA2026/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/kilobyte-developer/DSA2026/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/kilobyte-developer/DSA2026/tree/master/0392-is-subsequence) |
+| [0905-sort-array-by-parity](https://github.com/kilobyte-developer/DSA2026/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/kilobyte-developer/DSA2026/tree/master/0977-squares-of-a-sorted-array) |
 ## Binary Search
 |  |
@@ -94,6 +96,7 @@ Updated automatically when solutions are pushed to the repository.
 | [0242-valid-anagram](https://github.com/kilobyte-developer/DSA2026/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/kilobyte-developer/DSA2026/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/kilobyte-developer/DSA2026/tree/master/0349-intersection-of-two-arrays) |
+| [0905-sort-array-by-parity](https://github.com/kilobyte-developer/DSA2026/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/kilobyte-developer/DSA2026/tree/master/0977-squares-of-a-sorted-array) |
 ## String
 |  |
