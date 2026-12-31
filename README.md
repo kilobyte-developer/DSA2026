@@ -6,7 +6,7 @@ Updated automatically when solutions are pushed to the repository.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 55 | 43 | 12 | 0 |
+| 56 | 44 | 12 | 0 |
 <!-- LEETCODE_STATS_END -->
 
 <!---LeetCode Topics Start-->
