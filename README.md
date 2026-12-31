@@ -38,6 +38,7 @@ Updated automatically when solutions are pushed to the repository.
 | [1480-running-sum-of-1d-array](https://github.com/kilobyte-developer/DSA2026/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/kilobyte-developer/DSA2026/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1672-richest-customer-wealth](https://github.com/kilobyte-developer/DSA2026/tree/master/1672-richest-customer-wealth) |
+| [1748-sum-of-unique-elements](https://github.com/kilobyte-developer/DSA2026/tree/master/1748-sum-of-unique-elements) |
 | [1920-build-array-from-permutation](https://github.com/kilobyte-developer/DSA2026/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/kilobyte-developer/DSA2026/tree/master/1929-concatenation-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/kilobyte-developer/DSA2026/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -57,6 +58,7 @@ Updated automatically when solutions are pushed to the repository.
 | [0387-first-unique-character-in-a-string](https://github.com/kilobyte-developer/DSA2026/tree/master/0387-first-unique-character-in-a-string) |
 | [1207-unique-number-of-occurrences](https://github.com/kilobyte-developer/DSA2026/tree/master/1207-unique-number-of-occurrences) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/kilobyte-developer/DSA2026/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1748-sum-of-unique-elements](https://github.com/kilobyte-developer/DSA2026/tree/master/1748-sum-of-unique-elements) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/kilobyte-developer/DSA2026/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/kilobyte-developer/DSA2026/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Two Pointers
@@ -203,6 +205,7 @@ Updated automatically when solutions are pushed to the repository.
 | [0383-ransom-note](https://github.com/kilobyte-developer/DSA2026/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/kilobyte-developer/DSA2026/tree/master/0387-first-unique-character-in-a-string) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/kilobyte-developer/DSA2026/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1748-sum-of-unique-elements](https://github.com/kilobyte-developer/DSA2026/tree/master/1748-sum-of-unique-elements) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/kilobyte-developer/DSA2026/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Queue
 |  |
