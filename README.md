@@ -1,4 +1,14 @@
 # DSA2026
+<!-- LEETCODE_STATS_START -->
+## LeetCode Progress
+
+Updated automatically when solutions are pushed to the repository.
+
+| Total Solved | Easy | Medium | Hard |
+| ---: | ---: | ---: | ---: |
+| 55 | 43 | 12 | 0 |
+<!-- LEETCODE_STATS_END -->
+
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Array
