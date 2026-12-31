@@ -32,6 +32,7 @@ Updated automatically when solutions are pushed to the repository.
 | [0349-intersection-of-two-arrays](https://github.com/kilobyte-developer/DSA2026/tree/master/0349-intersection-of-two-arrays) |
 | [0643-maximum-average-subarray-i](https://github.com/kilobyte-developer/DSA2026/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/kilobyte-developer/DSA2026/tree/master/0704-binary-search) |
+| [0724-find-pivot-index](https://github.com/kilobyte-developer/DSA2026/tree/master/0724-find-pivot-index) |
 | [0905-sort-array-by-parity](https://github.com/kilobyte-developer/DSA2026/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/kilobyte-developer/DSA2026/tree/master/0977-squares-of-a-sorted-array) |
 | [1207-unique-number-of-occurrences](https://github.com/kilobyte-developer/DSA2026/tree/master/1207-unique-number-of-occurrences) |
@@ -161,6 +162,7 @@ Updated automatically when solutions are pushed to the repository.
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/kilobyte-developer/DSA2026/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/kilobyte-developer/DSA2026/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/kilobyte-developer/DSA2026/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/kilobyte-developer/DSA2026/tree/master/3364-minimum-positive-sum-subarray) |
