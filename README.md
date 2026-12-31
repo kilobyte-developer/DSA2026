@@ -72,6 +72,7 @@ Updated automatically when solutions are pushed to the repository.
 | [0283-move-zeroes](https://github.com/kilobyte-developer/DSA2026/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/kilobyte-developer/DSA2026/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/kilobyte-developer/DSA2026/tree/master/0349-intersection-of-two-arrays) |
+| [0392-is-subsequence](https://github.com/kilobyte-developer/DSA2026/tree/master/0392-is-subsequence) |
 | [0977-squares-of-a-sorted-array](https://github.com/kilobyte-developer/DSA2026/tree/master/0977-squares-of-a-sorted-array) |
 ## Binary Search
 |  |
@@ -108,6 +109,7 @@ Updated automatically when solutions are pushed to the repository.
 | [0344-reverse-string](https://github.com/kilobyte-developer/DSA2026/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/kilobyte-developer/DSA2026/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/kilobyte-developer/DSA2026/tree/master/0387-first-unique-character-in-a-string) |
+| [0392-is-subsequence](https://github.com/kilobyte-developer/DSA2026/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/kilobyte-developer/DSA2026/tree/master/0412-fizz-buzz) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/kilobyte-developer/DSA2026/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/kilobyte-developer/DSA2026/tree/master/3894-traffic-signal-color) |
@@ -176,6 +178,7 @@ Updated automatically when solutions are pushed to the repository.
 | ------- |
 | [0053-maximum-subarray](https://github.com/kilobyte-developer/DSA2026/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kilobyte-developer/DSA2026/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0392-is-subsequence](https://github.com/kilobyte-developer/DSA2026/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/kilobyte-developer/DSA2026/tree/master/0509-fibonacci-number) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/kilobyte-developer/DSA2026/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 ## Sliding Window
