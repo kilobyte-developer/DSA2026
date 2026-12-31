@@ -1,0 +1,35 @@
+name: Update LeetCode stats
+
+on:
+  push:
+    branches:
+      - "**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Update README stats
+        run: python scripts/update_leetcode_stats.py
+      - name: Commit updated stats
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "README stats are already up to date."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Update LeetCode solution stats"
+          git push
