@@ -85,6 +85,7 @@ Updated automatically when solutions are pushed to the repository.
 | [0162-find-peak-element](https://github.com/kilobyte-developer/DSA2026/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kilobyte-developer/DSA2026/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/kilobyte-developer/DSA2026/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/kilobyte-developer/DSA2026/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/kilobyte-developer/DSA2026/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/kilobyte-developer/DSA2026/tree/master/0704-binary-search) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/kilobyte-developer/DSA2026/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -225,4 +226,8 @@ Updated automatically when solutions are pushed to the repository.
 |  |
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/kilobyte-developer/DSA2026/tree/master/2413-smallest-even-multiple) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/kilobyte-developer/DSA2026/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
