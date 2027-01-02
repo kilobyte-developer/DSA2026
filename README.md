@@ -27,6 +27,7 @@ Updated automatically when solutions are pushed to the repository.
 | [0162-find-peak-element](https://github.com/kilobyte-developer/DSA2026/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kilobyte-developer/DSA2026/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/kilobyte-developer/DSA2026/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/kilobyte-developer/DSA2026/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/kilobyte-developer/DSA2026/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/kilobyte-developer/DSA2026/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/kilobyte-developer/DSA2026/tree/master/0349-intersection-of-two-arrays) |
@@ -55,6 +56,7 @@ Updated automatically when solutions are pushed to the repository.
 | [0049-group-anagrams](https://github.com/kilobyte-developer/DSA2026/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/kilobyte-developer/DSA2026/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/kilobyte-developer/DSA2026/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/kilobyte-developer/DSA2026/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/kilobyte-developer/DSA2026/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/kilobyte-developer/DSA2026/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/kilobyte-developer/DSA2026/tree/master/0349-intersection-of-two-arrays) |
@@ -98,6 +100,7 @@ Updated automatically when solutions are pushed to the repository.
 | [0049-group-anagrams](https://github.com/kilobyte-developer/DSA2026/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/kilobyte-developer/DSA2026/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/kilobyte-developer/DSA2026/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/kilobyte-developer/DSA2026/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/kilobyte-developer/DSA2026/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/kilobyte-developer/DSA2026/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/kilobyte-developer/DSA2026/tree/master/0349-intersection-of-two-arrays) |
@@ -216,6 +219,7 @@ Updated automatically when solutions are pushed to the repository.
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/kilobyte-developer/DSA2026/tree/master/0229-majority-element-ii) |
 | [0383-ransom-note](https://github.com/kilobyte-developer/DSA2026/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/kilobyte-developer/DSA2026/tree/master/0387-first-unique-character-in-a-string) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/kilobyte-developer/DSA2026/tree/master/1394-find-lucky-integer-in-an-array) |
@@ -233,4 +237,8 @@ Updated automatically when solutions are pushed to the repository.
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/kilobyte-developer/DSA2026/tree/master/0278-first-bad-version) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/kilobyte-developer/DSA2026/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
