@@ -63,6 +63,7 @@ Updated automatically when solutions are pushed to the repository.
 | [1207-unique-number-of-occurrences](https://github.com/kilobyte-developer/DSA2026/tree/master/1207-unique-number-of-occurrences) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/kilobyte-developer/DSA2026/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1748-sum-of-unique-elements](https://github.com/kilobyte-developer/DSA2026/tree/master/1748-sum-of-unique-elements) |
+| [1796-second-largest-digit-in-a-string](https://github.com/kilobyte-developer/DSA2026/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/kilobyte-developer/DSA2026/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/kilobyte-developer/DSA2026/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Two Pointers
@@ -118,6 +119,7 @@ Updated automatically when solutions are pushed to the repository.
 | [0387-first-unique-character-in-a-string](https://github.com/kilobyte-developer/DSA2026/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/kilobyte-developer/DSA2026/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/kilobyte-developer/DSA2026/tree/master/0412-fizz-buzz) |
+| [1796-second-largest-digit-in-a-string](https://github.com/kilobyte-developer/DSA2026/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/kilobyte-developer/DSA2026/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/kilobyte-developer/DSA2026/tree/master/3894-traffic-signal-color) |
 ## Union-Find
